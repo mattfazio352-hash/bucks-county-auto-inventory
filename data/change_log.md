@@ -3230,3 +3230,9 @@
 - New listings: 34
 - Removed / sold: 0
 - Price changes: 0
+
+## 2026-12-06
+
+- New listings: 3
+- Removed / sold: 29
+- Price changes: 0

@@ -17,6 +17,7 @@
     }
   },
   "vehicleCount": 17,
+  "scrapedAt": "2026-12-22T11:11:03.803Z",
   "vehicles": [
     {
       "dealerId": "fred-beans-vw",
@@ -45,7 +46,7 @@
         "https://pictures.dealer.com/f/fredbeansvolkswagenofdoylestownvw/1811/8e394934f8ee6fa5fde50e1c584d9d7cx.jpg"
       ],
       "description": "Is this 2015 MINI Cooper S Countryman your perfect car? Contact Fred Beans Volkswagen of Doylestown to see this Blue Metallic Base SUV available for $8489",
-      "scrapedAt": "2026-12-21T11:38:08.296Z"
+      "scrapedAt": "2026-12-22T11:10:53.265Z"
     },
     {
       "dealerId": "fred-beans-vw",
@@ -74,7 +75,36 @@
         "https://pictures.dealer.com/f/fredbeansvolkswagenofdoylestownvw/1811/8e394934f8ee6fa5fde50e1c584d9d7cx.jpg"
       ],
       "description": "Is this 2015 MINI Cooper S Countryman your perfect car? Contact Fred Beans Volkswagen of Doylestown to see this Blue Metallic Base SUV available for $8489",
-      "scrapedAt": "2026-12-21T11:38:07.959Z"
+      "scrapedAt": "2026-12-22T11:10:53.589Z"
+    },
+    {
+      "dealerId": "fred-beans-vw",
+      "listingUrl": "https://www.vwofdoylestown.com/used/Hyundai/2019-Hyundai-Santa-Fe-b61a0e28ac18131151cd1f592e8abb5f.htm",
+      "vin": "5NMS3CAD0KH059104",
+      "stockNumber": "V602932",
+      "year": 2019,
+      "make": "Hyundai",
+      "model": "Santa Fe",
+      "trim": null,
+      "bodyStyle": "SUV",
+      "condition": "Used",
+      "mileage": 123397,
+      "exteriorColor": "Machine Gray",
+      "interiorColor": "Black",
+      "engine": "I-4 cyl",
+      "transmission": "8-Speed Automatic with SHIFTRONIC",
+      "drivetrain": "https://schema.org/AllWheelDriveConfiguration",
+      "fuelType": "Regular Unleaded",
+      "fuelEconomyMpg": "21/27 MPG City/HwyDetails",
+      "salePrice": 10489,
+      "marketValuePrice": 11334,
+      "availability": "In Stock",
+      "photoCount": 1,
+      "photos": [
+        "https://pictures.dealer.com/f/fredbeansvolkswagenofdoylestownvw/1107/70a66a3d13150255cadad24ead32ffdcx.jpg"
+      ],
+      "description": "Is this 2019 Hyundai Santa Fe your perfect car? Contact Fred Beans Volkswagen of Doylestown to see this Machine Gray SEL Plus SUV available for $10489",
+      "scrapedAt": "2026-12-22T11:10:52.912Z"
     },
     {
       "dealerId": "fred-beans-vw",
@@ -103,7 +133,7 @@
         "https://pictures.dealer.com/f/fredbeansvolkswagenofdoylestownvw/1107/70a66a3d13150255cadad24ead32ffdcx.jpg"
       ],
       "description": "Is this 2019 Hyundai Santa Fe your perfect car? Contact Fred Beans Volkswagen of Doylestown to see this Machine Gray SEL Plus SUV available for $10489",
-      "scrapedAt": "2026-12-21T11:38:07.550Z"
+      "scrapedAt": "2026-12-22T11:10:53.476Z"
     },
     {
       "dealerId": "fred-beans-vw",
@@ -132,7 +162,7 @@
         "https://pictures.dealer.com/f/fredbeansvolkswagenofdoylestownvw/0436/0c15ca0db47c89c8bcfd71be2b2a8928x.jpg"
       ],
       "description": "Is this 2019 Chevrolet Cruze your perfect car? Contact Fred Beans Volkswagen of Doylestown to see this Summit White LS Sedan available for $11089",
-      "scrapedAt": "2026-12-21T11:38:08.878Z"
+      "scrapedAt": "2026-12-22T11:10:53.988Z"
     },
     {
       "dealerId": "fred-beans-vw",
@@ -161,36 +191,7 @@
         "https://pictures.dealer.com/f/fredbeansvolkswagenofdoylestownvw/0436/0c15ca0db47c89c8bcfd71be2b2a8928x.jpg"
       ],
       "description": "Is this 2019 Chevrolet Cruze your perfect car? Contact Fred Beans Volkswagen of Doylestown to see this Summit White LS Sedan available for $11089",
-      "scrapedAt": "2026-12-21T11:38:08.470Z"
-    },
-    {
-      "dealerId": "fred-beans-vw",
-      "listingUrl": "https://www.vwofdoylestown.com/used/Nissan/2017-Nissan-Altima-6c815d83ac184c6d00a07508a6655183.htm",
-      "vin": "1N4AL3AP6HC272190",
-      "stockNumber": "V604241",
-      "year": 2017,
-      "make": "Nissan",
-      "model": "Altima",
-      "trim": null,
-      "bodyStyle": "Sedan",
-      "condition": "Used",
-      "mileage": 85936,
-      "exteriorColor": "Pearl White",
-      "interiorColor": "Charcoal",
-      "engine": "I-4 cyl",
-      "transmission": "CVT with Xtronic",
-      "drivetrain": "https://schema.org/FrontWheelDriveConfiguration",
-      "fuelType": "Regular Unleaded",
-      "fuelEconomyMpg": "27/39 MPG City/HwyDetails",
-      "salePrice": 11489,
-      "marketValuePrice": 12676,
-      "availability": "In Stock",
-      "photoCount": 1,
-      "photos": [
-        "https://pictures.dealer.com/f/fredbeansvolkswagenofdoylestownvw/0708/e9f4d7e182c69f1c97db54a6ed20cbc6x.jpg"
-      ],
-      "description": "Is this 2017 Nissan Altima your perfect car? Contact Fred Beans Volkswagen of Doylestown to see this Pearl White 2.5 SR Sedan available for $11489",
-      "scrapedAt": "2026-12-21T11:38:10.038Z"
+      "scrapedAt": "2026-12-22T11:10:53.787Z"
     },
     {
       "dealerId": "fred-beans-vw",
@@ -219,123 +220,94 @@
         "https://pictures.dealer.com/f/fredbeansvolkswagenofdoylestownvw/0331/9151b16794fc2e53023c13d24036d4c8x.jpg"
       ],
       "description": "Is this 2019 Mercedes-Benz GLC your perfect car? Contact Fred Beans Volkswagen of Doylestown to see this Black GLC 300 SUV available for $12389",
-      "scrapedAt": "2026-12-21T11:38:12.986Z"
+      "scrapedAt": "2026-12-22T11:10:56.273Z"
     },
     {
       "dealerId": "fred-beans-vw",
-      "listingUrl": "https://www.vwofdoylestown.com/used/Volkswagen/2014-Volkswagen-Beetle-60ad18bbac18224eefc6e7dee36d048e.htm",
-      "vin": "3VWHP7AT3EM608757",
-      "stockNumber": "V60521Z",
-      "year": 2014,
-      "make": "Volkswagen",
-      "model": "Beetle",
-      "trim": null,
-      "bodyStyle": "Hatchback",
-      "condition": "Used",
-      "mileage": 50258,
-      "exteriorColor": "Candy White",
-      "interiorColor": "Beige",
-      "engine": "I-5 cyl",
-      "transmission": "5-Speed Manual",
-      "drivetrain": "https://schema.org/FrontWheelDriveConfiguration",
-      "fuelType": "Regular Unleaded",
-      "fuelEconomyMpg": "22/31 MPG City/HwyDetails",
-      "salePrice": 12989,
-      "marketValuePrice": 16887,
-      "availability": "In Stock",
-      "photoCount": 1,
-      "photos": [
-        "https://pictures.dealer.com/f/fredbeansvolkswagenofdoylestownvw/0414/ae2198145cdf5e5bcdfaf898236ead78x.jpg"
-      ],
-      "description": "Is this 2014 Volkswagen Beetle your perfect car? Contact Fred Beans Volkswagen of Doylestown to see this Candy White 2.5L Hatchback available for $12989",
-      "scrapedAt": "2026-12-21T11:38:12.323Z"
-    },
-    {
-      "dealerId": "fred-beans-vw",
-      "listingUrl": "https://www.vwofdoylestown.com/used/Nissan/2018-Nissan-Altima-3b5df8adac184e8ee10f99eb73711325.htm",
-      "vin": "1N4AL3APXJC227940",
-      "stockNumber": "V60097SL1",
-      "year": 2018,
-      "make": "Nissan",
-      "model": "Altima",
-      "trim": null,
-      "bodyStyle": "Sedan",
-      "condition": "Used",
-      "mileage": 65858,
-      "exteriorColor": "Brilliant Silver",
-      "interiorColor": "Charcoal",
-      "engine": "I-4 cyl",
-      "transmission": "CVT with Xtronic",
-      "drivetrain": "https://schema.org/FrontWheelDriveConfiguration",
-      "fuelType": "Regular Unleaded",
-      "fuelEconomyMpg": "27/38 MPG City/HwyDetails",
-      "salePrice": 13089,
-      "marketValuePrice": 14454,
-      "availability": "In Stock",
-      "photoCount": 1,
-      "photos": [
-        "https://pictures.dealer.com/f/fredbeansvolkswagenofdoylestownvw/0597/0476e3328f636dba7f6f3e45f2114a13x.jpg"
-      ],
-      "description": "Is this 2018 Nissan Altima your perfect car? Contact Fred Beans Volkswagen of Doylestown to see this Brilliant Silver 2.5 S Sedan available for $13089",
-      "scrapedAt": "2026-12-21T11:38:13.479Z"
-    },
-    {
-      "dealerId": "fred-beans-vw",
-      "listingUrl": "https://www.vwofdoylestown.com/used/Subaru/2014-Subaru-Outback-7704aca8ac183823331084cb318dc89f.htm",
-      "vin": "4S4BRBCC9E1248115",
-      "stockNumber": "V60554P1",
-      "year": 2014,
-      "make": "Subaru",
-      "model": "Outback",
-      "trim": null,
-      "bodyStyle": "SUV",
-      "condition": "Used",
-      "mileage": 76037,
-      "exteriorColor": "Twilight Blue Metallic",
-      "interiorColor": "Ivory",
-      "engine": "H-4 cyl",
-      "transmission": "6-Speed Manual",
-      "drivetrain": "https://schema.org/AllWheelDriveConfiguration",
-      "fuelType": "Regular Unleaded",
-      "fuelEconomyMpg": "22/29 MPG City/HwyDetails",
-      "salePrice": 13489,
-      "marketValuePrice": null,
-      "availability": "In Stock",
-      "photoCount": 1,
-      "photos": [
-        "https://pictures.dealer.com/f/fredbeansvolkswagenofdoylestownvw/0330/3f3ed2cde512cbee337a7dc3585c83d9x.jpg"
-      ],
-      "description": "Is this 2014 Subaru Outback your perfect car? Contact Fred Beans Volkswagen of Doylestown to see this Twilight Blue Metallic 2.5i Premium SUV available for $13489",
-      "scrapedAt": "2026-12-21T11:38:13.607Z"
-    },
-    {
-      "dealerId": "fred-beans-vw",
-      "listingUrl": "https://www.vwofdoylestown.com/used/Volkswagen/2019-Volkswagen-Jetta-d530417bac18540aa274e96623f9f40f.htm",
-      "vin": "3VWC57BU3KM242835",
-      "stockNumber": "V60539X1",
+      "listingUrl": "https://www.vwofdoylestown.com/used/Volkswagen/2019-Volkswagen-Jetta-908d9a65ac181ba02dc05d2c16ceab56.htm",
+      "vin": "3VWC57BU9KM083853",
+      "stockNumber": "V60604S1",
       "year": 2019,
       "make": "Volkswagen",
       "model": "Jetta",
       "trim": null,
       "bodyStyle": "Sedan",
       "condition": "Used",
-      "mileage": 68627,
-      "exteriorColor": "Pure White",
-      "interiorColor": "Storm Gray/Black",
+      "mileage": 83089,
+      "exteriorColor": "Platinum Gray",
+      "interiorColor": "Titan Black",
       "engine": "I-4 cyl",
       "transmission": "8-Speed Automatic with Tiptronic",
       "drivetrain": "https://schema.org/FrontWheelDriveConfiguration",
       "fuelType": "Regular Unleaded",
       "fuelEconomyMpg": "30/40 MPG City/HwyDetails",
-      "salePrice": 14440,
-      "marketValuePrice": 16885,
+      "salePrice": 12489,
+      "marketValuePrice": 13885,
       "availability": "In Stock",
       "photoCount": 1,
       "photos": [
-        "https://pictures.dealer.com/f/fredbeansvolkswagenofdoylestownvw/1745/9e032f2258675f1041a93bf255d7aec8x.jpg"
+        "https://pictures.dealer.com/f/fredbeansvolkswagenofdoylestownvw/1913/00843b1e811656aec906517fcb74dcfbx.jpg"
       ],
-      "description": "Is this 2019 Volkswagen Jetta your perfect car? Contact Fred Beans Volkswagen of Doylestown to see this Pure White R-Line Sedan available for $14440",
-      "scrapedAt": "2026-12-21T11:38:12.484Z"
+      "description": "Is this 2019 Volkswagen Jetta your perfect car? Contact Fred Beans Volkswagen of Doylestown to see this Platinum Gray 1.4T SE Sedan available for $12489",
+      "scrapedAt": "2026-12-22T11:10:56.163Z"
+    },
+    {
+      "dealerId": "fred-beans-vw",
+      "listingUrl": "https://www.vwofdoylestown.com/used/Land-Rover/2016-Land-Rover-Range-Rover-Sport-1fe57d7dac18150fc7e843b28bf41282.htm",
+      "vin": "SALWR2VF0GA569002",
+      "stockNumber": "V60555P1",
+      "year": 2016,
+      "make": "Land Rover",
+      "model": "Range Rover Sport",
+      "trim": null,
+      "bodyStyle": "SUV",
+      "condition": "Used",
+      "mileage": 91494,
+      "exteriorColor": "White",
+      "interiorColor": "Ebony/Ebony",
+      "engine": "V-6 cyl",
+      "transmission": "8-Speed Automatic",
+      "drivetrain": "https://schema.org/FourWheelDriveConfiguration",
+      "fuelType": "Premium Unleaded",
+      "fuelEconomyMpg": "17/23 MPG City/HwyDetails",
+      "salePrice": 14489,
+      "marketValuePrice": 16766,
+      "availability": "In Stock",
+      "photoCount": 1,
+      "photos": [
+        "https://pictures.dealer.com/f/fredbeansvolkswagenofdoylestownvw/1298/daba4f68168bed466d7c255473b84b6bx.jpg"
+      ],
+      "description": "Is this 2016 Land Rover Range Rover Sport your perfect car? Contact Fred Beans Volkswagen of Doylestown to see this White 3.0L V6 Supercharged HSE SUV available for $14489",
+      "scrapedAt": "2026-12-22T11:10:58.960Z"
+    },
+    {
+      "dealerId": "fred-beans-vw",
+      "listingUrl": "https://www.vwofdoylestown.com/used/Volkswagen/2022-Volkswagen-Tiguan-949ac98bac1844b00b982250dc9282bd.htm",
+      "vin": "3VV8B7AX4NM075999",
+      "stockNumber": "V60225SD",
+      "year": 2022,
+      "make": "Volkswagen",
+      "model": "Tiguan",
+      "trim": null,
+      "bodyStyle": "SUV",
+      "condition": "Used",
+      "mileage": 68628,
+      "exteriorColor": "White",
+      "interiorColor": "Titan Black",
+      "engine": "I-4 cyl",
+      "transmission": "8-Speed Automatic with Tiptronic",
+      "drivetrain": "https://schema.org/AllWheelDriveConfiguration",
+      "fuelType": "Regular Unleaded",
+      "fuelEconomyMpg": "21/28 MPG City/HwyDetails",
+      "salePrice": 18489,
+      "marketValuePrice": 22445,
+      "availability": "In Stock",
+      "photoCount": 1,
+      "photos": [
+        "https://pictures.dealer.com/f/fredbeansvolkswagenofdoylestownvw/0521/066529d91f174339fe20592376ca397ex.jpg"
+      ],
+      "description": "Is this 2022 Volkswagen Tiguan your perfect car? Contact Fred Beans Volkswagen of Doylestown to see this White 2.0T SE R-Line Black SUV available for $18489",
+      "scrapedAt": "2026-12-22T11:10:58.834Z"
     },
     {
       "dealerId": "fred-beans-vw",
@@ -364,7 +336,7 @@
         "https://pictures.dealer.com/f/fredbeansvolkswagenofdoylestownvw/1544/783955fb55c38ba930dfeafd844eb10fx.jpg"
       ],
       "description": "Is this 2023 Kia Seltos your perfect car? Contact Fred Beans Volkswagen of Doylestown to see this Cherry Black EX SUV available for $18789",
-      "scrapedAt": "2026-12-21T11:38:15.672Z"
+      "scrapedAt": "2026-12-22T11:10:59.123Z"
     },
     {
       "dealerId": "fred-beans-vw",
@@ -393,7 +365,7 @@
         "https://pictures.dealer.com/f/fredbeansvolkswagenofdoylestownvw/1819/e9c361229320103ba9de5db0d08aabd2x.jpg"
       ],
       "description": "Is this 2024 Volkswagen Taos your perfect car? Contact Fred Beans Volkswagen of Doylestown to see this Pyrite Silver 1.5T S SUV available for $19089",
-      "scrapedAt": "2026-12-21T11:38:16.566Z"
+      "scrapedAt": "2026-12-22T11:11:02.324Z"
     },
     {
       "dealerId": "fred-beans-vw",
@@ -422,7 +394,7 @@
         "https://pictures.dealer.com/f/fredbeansvolkswagenofdoylestownvw/0124/6d416e0e2ce2bc5a0ebf624c29be2e90x.jpg"
       ],
       "description": "Is this 2024 Volkswagen Jetta your perfect car? Contact Fred Beans Volkswagen of Doylestown to see this Platinum Gray 1.5T SE Sedan available for $19220",
-      "scrapedAt": "2026-12-21T11:38:16.477Z"
+      "scrapedAt": "2026-12-22T11:11:02.839Z"
     },
     {
       "dealerId": "fred-beans-vw",
@@ -451,7 +423,36 @@
         "https://pictures.dealer.com/f/fredbeansvolkswagenofdoylestownvw/0245/fba2c02854ef1f4555ddc12f38cfef5bx.jpg"
       ],
       "description": "Is this 2023 Volkswagen Jetta your perfect car? Contact Fred Beans Volkswagen of Doylestown to see this Opal White Pearl 1.5T SE Sedan available for $19489",
-      "scrapedAt": "2026-12-21T11:38:17.182Z"
+      "scrapedAt": "2026-12-22T11:11:03.023Z"
+    },
+    {
+      "dealerId": "fred-beans-vw",
+      "listingUrl": "https://www.vwofdoylestown.com/certified/Volkswagen/2023-Volkswagen-Taos-3ca010a7ac18448d1ceb141e32ac1f4d.htm",
+      "vin": "3VVNX7B20PM344882",
+      "stockNumber": "V60541X",
+      "year": 2023,
+      "make": "Volkswagen",
+      "model": "Taos",
+      "trim": null,
+      "bodyStyle": "SUV",
+      "condition": "Certified",
+      "mileage": 32506,
+      "exteriorColor": "Kings Red",
+      "interiorColor": "Black",
+      "engine": "I-4 cyl",
+      "transmission": "7-Speed DSG Automatic with Tiptronic",
+      "drivetrain": "https://schema.org/AllWheelDriveConfiguration",
+      "fuelType": "Regular Unleaded",
+      "fuelEconomyMpg": "25/32 MPG City/HwyDetails",
+      "salePrice": 19889,
+      "marketValuePrice": 24558,
+      "availability": "In Stock",
+      "photoCount": 1,
+      "photos": [
+        "https://pictures.dealer.com/f/fredbeansvolkswagenofdoylestownvw/1926/da9b2b4b6d77f172071c54c90c3a50f8x.jpg"
+      ],
+      "description": "Is this 2023 Volkswagen Taos your perfect car? Contact Fred Beans Volkswagen of Doylestown to see this Kings Red 1.5T SE SUV available for $19889",
+      "scrapedAt": "2026-12-22T11:11:03.722Z"
     },
     {
       "dealerId": "fred-beans-vw",
@@ -480,7 +481,7 @@
         "https://pictures.dealer.com/f/fredbeansvolkswagenofdoylestownvw/1611/741bbac69ed17ab5a171eea32328f151x.jpg"
       ],
       "description": "Is this 2015 Volkswagen Beetle your perfect car? Contact Fred Beans Volkswagen of Doylestown to see this White 2.0 TDI Convertible available for $19989",
-      "scrapedAt": "2026-12-21T11:38:17.429Z"
+      "scrapedAt": "2026-12-22T11:11:03.451Z"
     },
     {
       "dealerId": "fred-beans-vw",
@@ -509,7 +510,7 @@
         "https://pictures.dealer.com/f/fredbeansvolkswagenofdoylestownvw/0774/bc97cd8494f7b51183e4c0dfab3e6863x.jpg"
       ],
       "description": "Is this 2023 Volkswagen Taos your perfect car? Contact Fred Beans Volkswagen of Doylestown to see this Deep Black Pearl 1.5T SE SUV available for $20789",
-      "scrapedAt": "2026-12-21T11:38:18.476Z"
+      "scrapedAt": "2026-12-22T11:11:03.486Z"
     }
   ]
 }

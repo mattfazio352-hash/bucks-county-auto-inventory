@@ -3374,3 +3374,9 @@
 - New listings: 5
 - Removed / sold: 0
 - Price changes: 0
+
+## 2026-12-30
+
+- New listings: 33
+- Removed / sold: 5
+- Price changes: 0

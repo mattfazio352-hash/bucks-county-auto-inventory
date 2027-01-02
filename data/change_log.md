@@ -3392,3 +3392,9 @@
 - New listings: 172
 - Removed / sold: 139
 - Price changes: 0
+
+## 2027-01-02
+
+- New listings: 11
+- Removed / sold: 172
+- Price changes: 0
